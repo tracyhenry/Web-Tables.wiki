@@ -14,8 +14,17 @@ Use `manage.py makemigrations` then `manage.py migrate` to track changes in mode
     >>> quit()
 
 #### The Screen Command
-`screen -dR name` : enter a new screen called name;
+* `screen -dR name` : enter a new screen called name;
 
-`screen -list` : list all screens;
+* `screen -list` : list all screens;
 
-`Ctrl A + D` : detach from current screen.
+* `Ctrl A + D` : detach from current screen.
+
+#### Steps took to make sqlite work from scratch.
+1. Remove any old databases.
+
+2. Call `python manage.py makemigrations` to generate a migration file. Then delete the `djangomigrations` model in there.
+
+3. Call `python manage.py migrate` to create an empty database.
+
+4. Call `sqlite3 dbname < table_sqlite.sql` to populate the database with initial data.
