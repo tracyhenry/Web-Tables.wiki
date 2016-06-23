@@ -21,7 +21,7 @@ Use `manage.py makemigrations` then `manage.py migrate` to track changes in mode
 * `Ctrl A + D` : detach from current screen.
 
 #### Steps took to make sqlite work from scratch.
-1. Remove any old databases.
+1. Remove any old databases and migration files.
 
 2. Call `python manage.py makemigrations` to generate a migration file. Then delete the `djangomigrations` model in there.
 
