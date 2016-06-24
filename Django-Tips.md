@@ -28,3 +28,6 @@ Use `manage.py makemigrations` then `manage.py migrate` to track changes in mode
 3. Call `python manage.py migrate` to create an empty database.
 
 4. Call `sqlite3 dbname < table_sqlite.sql` to populate the database with initial data.
+
+#### Properly format sqlite shell output
+`.mode column` then `.headers on`
